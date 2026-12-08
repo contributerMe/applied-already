@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1320" height="1210" viewBox="0 0 1320 1210" role="img" aria-label="Application capture, Gmail sync, and status updates">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#547069"/></marker></defs>
+<rect width="1320" height="1210" fill="#f7faf9"/>
+<rect x="28" y="82" width="404" height="1095" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="46" y="108" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#142e2a">01   Capture a listing</text>
+<rect x="458" y="82" width="404" height="1095" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="476" y="108" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#142e2a">02   Link and sync Gmail</text>
+<rect x="888" y="82" width="404" height="1095" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="906" y="108" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#142e2a">03   Reconcile application status</text>
+<polyline points="230,194 230,228" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="230,304 230,338" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="230,414 230,448" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="230,524 230,559" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="230,653 230,690" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="251" y="674" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">Yes</text>
+<polyline points="320,606 417,606 417,854 380,854" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="409" y="595" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">No</text>
+<polyline points="230,766 230,825" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="290" y="799" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">Possible match only</text>
+<polyline points="230,901 230,947" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="660,194 660,228" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="660,304 660,338" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="660,414 660,458" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="660,534 660,570" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="660,664 660,700" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="680" y="686" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">No</text>
+<polyline points="750,617 849,617 849,857 810,857" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="819" y="607" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">Yes</text>
+<polyline points="660,899 660,947" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="660,1023 660,1064" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="825,1092 873,1092 873,266 915,266" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="872" y="822" transform="rotate(-90 872 822)" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">Successful sync</text>
+<polyline points="1090,194 1090,228" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="1090,304 1090,338" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="1090,444 1090,480" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="1113" y="467" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">Yes</text>
+<polyline points="1185,391 1280,391 1280,635 1195,635" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="1265" y="380" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">No</text>
+<polyline points="1090,687 1090,723" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="1114" y="710" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">Yes</text>
+<polyline points="1195,635 1280,635 1280,881 1195,881" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="1237" y="623" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">No</text>
+<polyline points="1090,933 1090,972" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="1113" y="957" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">Yes</text>
+<polyline points="910,761 900,761 900,1107 935,1107" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<polyline points="1090,1048 1090,1080" fill="none" stroke="#547069" stroke-width="1.5" marker-end="url(#arrow)"/>
+<text x="35" y="46.0" text-anchor="start" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#142e2a">Application capture, Gmail sync, and status updates</text>
+<rect x="80" y="140" width="300" height="54" rx="27.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="230.0" y="172.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#142e2a">Open popup on a listing</text>
+<rect x="80" y="228" width="300" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="230.0" y="261.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Read current listing ID, URL,</text>
+<text x="230.0" y="281.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">role, company, and source</text>
+<rect x="80" y="338" width="300" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="230.0" y="371.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Confirm detected details</text>
+<text x="230.0" y="391.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Edit and recheck if needed</text>
+<rect x="50" y="448" width="360" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="230.0" y="481.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Query IndexedDB</text>
+<text x="230.0" y="501.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Board + job ID → saved URL → role/company¹</text>
+<polygon points="230.0,559 320,606.0 230.0,653 140,606.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="230.0" y="601.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Prior record</text>
+<text x="230.0" y="621.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">found?</text>
+<rect x="60" y="690" width="340" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="230.0" y="723.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Show saved date, status, and URL</text>
+<text x="230.0" y="743.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Block a repeat save for the same listing</text>
+<rect x="80" y="825" width="300" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="230.0" y="858.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Track this page or explicitly</text>
+<text x="230.0" y="878.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">track a separate opening</text>
+<rect x="65" y="947" width="330" height="65" rx="32.5" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="230.0" y="974.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#142e2a">Save application and timeline event</text>
+<text x="230.0" y="994.5" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#142e2a">to IndexedDB in one transaction</text>
+<text x="55" y="1095.5" text-anchor="start" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#142e2a">¹ Role/company is the fallback without a job ID.</text>
+<text x="55" y="1115.5" text-anchor="start" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#142e2a">A role match across boards can be a warning.</text>
+<rect x="510" y="140" width="300" height="54" rx="27.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="660.0" y="172.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#142e2a">Open a saved application</text>
+<rect x="510" y="228" width="300" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="660.0" y="261.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Grant read-only access and</text>
+<text x="660.0" y="281.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">search Gmail from the detail view</text>
+<rect x="510" y="338" width="300" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="660.0" y="371.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Review search results and link</text>
+<text x="660.0" y="391.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">the relevant conversation</text>
+<rect x="510" y="458" width="300" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="660.0" y="491.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Link, Sync now, or hourly check</text>
+<text x="660.0" y="511.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Request the linked Gmail thread</text>
+<polygon points="660.0,570 750,617.0 660.0,664 570,617.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="660.0" y="612.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Thread read</text>
+<text x="660.0" y="632.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">succeeded?</text>
+<rect x="485" y="700" width="350" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="660.0" y="733.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Keep current status</text>
+<text x="660.0" y="753.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Show a sync error on manual sync</text>
+<rect x="510" y="823" width="300" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="660.0" y="856.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Separate Sent from Received</text>
+<text x="660.0" y="876.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Skip drafts, spam, and trash</text>
+<rect x="480" y="947" width="360" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="660.0" y="980.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Keep subjects, short excerpts, and dates</text>
+<text x="660.0" y="1000.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Extract explicit interview round numbers</text>
+<rect x="495" y="1064" width="330" height="56" rx="28.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="660.0" y="1097.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#142e2a">Save linked activity and rounds locally</text>
+<rect x="930" y="140" width="320" height="54" rx="27.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="1090.0" y="172.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#142e2a">Startup or hourly status check</text>
+<rect x="915" y="228" width="350" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="1090.0" y="261.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Load application date, status,</text>
+<text x="1090.0" y="281.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">manual status history, and linked activity</text>
+<polygon points="1090.0,338 1185,391.0 1090.0,444 995,391.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="1090.0" y="386.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Manual status</text>
+<text x="1090.0" y="406.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">change exists?</text>
+<rect x="915" y="480" width="350" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="1090.0" y="513.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Preserve the user’s status</text>
+<text x="1090.0" y="533.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Continue showing linked email and rounds</text>
+<polygon points="1090.0,583 1195,635.0 1090.0,687 985,635.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="1090.0" y="630.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Meaningful inbound</text>
+<text x="1090.0" y="650.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">mail?</text>
+<rect x="910" y="723" width="360" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="1090.0" y="756.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Infer interview, recruiter contact,</text>
+<text x="1090.0" y="776.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">rejection, or offer when supported</text>
+<polygon points="1090.0,829 1195,881.0 1090.0,933 985,881.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="1090.0" y="876.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Still Applied and</text>
+<text x="1090.0" y="896.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">30 days elapsed?</text>
+<rect x="910" y="972" width="360" height="76" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="1090.0" y="1005.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Set Ghosted after successful sync</text>
+<text x="1090.0" y="1025.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">for a linked thread, or by date if unlinked</text>
+<rect x="935" y="1080" width="310" height="54" rx="27.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="1090.0" y="1112.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#142e2a">Record status changes in timeline</text>
+<text x="925" y="1153.5" text-anchor="start" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#142e2a">If below 30 days, retain the current status.</text>
+</svg>
