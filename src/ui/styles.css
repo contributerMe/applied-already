@@ -1,0 +1,76 @@
+:root {
+  color-scheme: light;
+  font: 15px/1.5 system-ui, sans-serif;
+  color: #182a24;
+  background: #f4f7f4;
+}
+body { margin: 0; }
+main { padding: 24px; }
+.popup { width: 275px; display: grid; gap: 10px; }
+h1 { margin: 0 0 12px; font-size: 1.45rem; line-height: 1.2; }
+p { color: #42564d; }
+button, input { font: inherit; border-radius: 7px; padding: 8px 12px; }
+button { border: 1px solid #235846; background: #235846; color: white; cursor: pointer; }
+button.secondary { background: transparent; color: #235846; }
+button:disabled { opacity: .65; cursor: wait; }
+input { box-sizing: border-box; width: 100%; border: 1px solid #82968b; margin-top: 4px; }
+.applications { padding: 0; list-style: none; }
+.applications li { padding: 12px 0; border-bottom: 1px solid #d3ddd6; overflow-wrap: anywhere; }
+a { color: #235846; font-weight: 600; }
+small { display: block; color: #42564d; }
+
+nav { display: flex; gap: 6px; flex-wrap: wrap; margin-bottom: 24px; }
+nav button { padding: 6px 9px; }
+h1 { overflow-wrap: anywhere; }
+h2 { font-size: 1.12rem; margin-top: 24px; }
+.fields { display: grid; gap: 12px; }
+.two-columns { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.fields label { display: block; font-weight: 600; min-width: 0; }
+.fields input, .fields textarea, .fields select {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  margin-top: 4px;
+  border: 1px solid #82968b;
+  border-radius: 7px;
+  background: white;
+  color: #182a24;
+  padding: 7px 8px;
+  font: inherit;
+  font-weight: 400;
+}
+.fields textarea { resize: vertical; }
+.record-link {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #235846;
+  font-weight: 650;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+.record-link:hover { text-decoration: underline; }
+.back { margin-bottom: 16px; }
+.muted { font-size: .9rem; }
+@media (max-width: 350px) {
+  main { padding: 16px; }
+  .two-columns { grid-template-columns: 1fr; }
+}
+.source-icon {
+  display: inline-grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  border-radius: 5px;
+  font-size: .8rem;
+  font-weight: 750;
+  color: white;
+  background: #42564d;
+  vertical-align: middle;
+}
+.source-icon.linkedin { background: #0a66c2; }
+.source-icon.naukri { background: #1743a3; }
+.source-icon.wellfound { background: #202026; }
+.source-icons { display: inline-flex; gap: 3px; }
+button.danger { color: #9c2929; border-color: #9c2929; }

@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1230" height="920" viewBox="0 0 1230 920" role="img" aria-label="Job Application Tracker · Use cases">
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8 Z" fill="#547069"/></marker></defs>
+<rect width="1230" height="920" fill="#f7faf9"/>
+<rect x="190" y="84" width="825" height="800" rx="12" fill="#ffffff" stroke="#16745f" stroke-width="1.5"/>
+<text x="208" y="110" text-anchor="start" font-family="Arial,sans-serif" font-size="15" font-weight="700" fill="#142e2a">Job Application Tracker extension</text>
+<polyline points="137,397 232,200" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="137,397 232,292" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="137,397 232,384" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="137,397 232,600" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="137,397 232,680" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="137,397 232,760" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="137,397 172,397 172,476 584,476 584,292 626,292" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="137,397 172,397 172,476 626,476" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="1070,316 1039,316 1039,200 962,200" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="1070,316 1039,316 1039,292 962,292" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="1070,316 1039,316 1039,384 962,384" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="1070,687 1049,687 1049,600 962,600" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="1070,687 1049,687 1049,384 962,384" fill="none" stroke="#547069" stroke-width="1.5"/>
+<polyline points="556,384 572,384 572,200 556,200" fill="none" stroke="#547069" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="596" y="332" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">«include»</text>
+<polyline points="794,414 980,414 980,600 962,600" fill="none" stroke="#547069" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="971" y="545" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">«include»</text>
+<polyline points="794,630 794,650" fill="none" stroke="#547069" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="840" y="643" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">«include»</text>
+<polyline points="962,600 990,600 990,760 962,760" fill="none" stroke="#547069" stroke-width="1.5" stroke-dasharray="6 4" marker-end="url(#arrow)"/>
+<text x="978" y="715" text-anchor="middle" font-family="Arial,sans-serif" font-size="13" fill="#142e2a" stroke="#f7faf9" stroke-width="5" paint-order="stroke">«include»</text>
+<text x="35" y="49.0" text-anchor="start" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#142e2a">Job Application Tracker · Use cases</text>
+<text x="240" y="147.0" text-anchor="start" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#142e2a">Capture and review</text>
+<text x="630" y="147.0" text-anchor="start" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#142e2a">Email and status</text>
+<text x="240" y="555.0" text-anchor="start" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#142e2a">Records and portability</text>
+<text x="630" y="555.0" text-anchor="start" font-family="Arial,sans-serif" font-size="13" font-weight="400" fill="#142e2a">Status safeguards</text>
+<g fill="none" stroke="#16745f" stroke-width="2"><circle cx="95.0" cy="371" r="10"/><path d="M95.0 382v32 m-23 -23h46 m-23 23l-17 21 m17 -21l17 21"/></g>
+<text x="95.0" y="452" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Job applicant</text>
+<g fill="none" stroke="#16745f" stroke-width="2"><circle cx="1120.0" cy="301" r="10"/><path d="M1120.0 312v32 m-23 -23h46 m-23 23l-17 21 m17 -21l17 21"/></g>
+<text x="1120.0" y="382" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Gmail API</text>
+<g fill="none" stroke="#16745f" stroke-width="2"><circle cx="1120.0" cy="671" r="10"/><path d="M1120.0 682v32 m-23 -23h46 m-23 23l-17 21 m17 -21l17 21"/></g>
+<text x="1120.0" y="752" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Chrome alarms</text>
+<ellipse cx="394.0" cy="200.0" rx="162.0" ry="30.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="394.0" y="205.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Check for previous applications</text>
+<ellipse cx="394.0" cy="292.0" rx="162.0" ry="32.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="394.0" y="287.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Review matched details or</text>
+<text x="394.0" y="307.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">correct job metadata</text>
+<ellipse cx="394.0" cy="384.0" rx="162.0" ry="30.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="394.0" y="389.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Save current listing</text>
+<ellipse cx="394.0" cy="600.0" rx="162.0" ry="30.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="394.0" y="605.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Find and edit saved applications</text>
+<ellipse cx="394.0" cy="680.0" rx="162.0" ry="30.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="394.0" y="685.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Review next actions and timeline</text>
+<ellipse cx="394.0" cy="760.0" rx="162.0" ry="30.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="394.0" y="765.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Export, restore, or delete records</text>
+<ellipse cx="794.0" cy="200.0" rx="168.0" ry="30.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="794.0" y="205.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Authorize read-only Gmail access</text>
+<ellipse cx="794.0" cy="292.0" rx="168.0" ry="32.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="794.0" y="297.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Search and link a recruiting thread</text>
+<ellipse cx="794.0" cy="384.0" rx="168.0" ry="30.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="794.0" y="389.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Sync sent and received activity</text>
+<ellipse cx="794.0" cy="477.0" rx="168.0" ry="30.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="794.0" y="482.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Review extracted interview rounds</text>
+<ellipse cx="794.0" cy="600.0" rx="168.0" ry="30.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="794.0" y="605.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Reconcile application status</text>
+<ellipse cx="794.0" cy="680.0" rx="168.0" ry="30.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="794.0" y="685.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Check 30 days without a reply</text>
+<ellipse cx="794.0" cy="760.0" rx="168.0" ry="30.0" fill="#e3f3ee" stroke="#16745f" stroke-width="1.5"/>
+<text x="794.0" y="765.0" text-anchor="middle" font-family="Arial,sans-serif" font-size="15" font-weight="400" fill="#142e2a">Preserve manually set status</text>
+</svg>
