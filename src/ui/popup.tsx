@@ -78,7 +78,7 @@ function Popup() {
 
   return (
     <main className="popup">
-      <h1>Job Application Tracker</h1>
+      <h1>AppliedAlready</h1>
       {loading && <p role="status">Checking this listing…</p>}
       {check && (
         <>

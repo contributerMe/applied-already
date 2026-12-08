@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <mxfile host="app.diagrams.net">
-  <diagram name="Job Application Tracker · Use cases">
+  <diagram name="AppliedAlready · Use cases">
     <mxGraphModel grid="1" page="1" pageWidth="1230" pageHeight="920" background="#f7faf9">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="heading" value="Job Application Tracker · Use cases" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=16;fontColor=#142e2a;strokeColor=#16745f;fillColor=#e3f3ee;strokeWidth=1.5;text;align=left;verticalAlign=middle;fontSize=26;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
+        <mxCell id="heading" value="AppliedAlready · Use cases" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=16;fontColor=#142e2a;strokeColor=#16745f;fillColor=#e3f3ee;strokeWidth=1.5;text;align=left;verticalAlign=middle;fontSize=26;fontStyle=1;strokeColor=none;fillColor=none;" vertex="1" parent="1">
           <mxGeometry x="35" y="20" width="1160" height="42" as="geometry" />
         </mxCell>
-        <mxCell id="scope" value="Job Application Tracker extension" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=16;fontColor=#142e2a;strokeColor=#16745f;fillColor=#ffffff;strokeWidth=1.5;rounded=1;arcSize=5;verticalAlign=top;align=left;spacingTop=13;spacingLeft=18;fontStyle=1;" vertex="1" parent="1">
+        <mxCell id="scope" value="AppliedAlready extension" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=16;fontColor=#142e2a;strokeColor=#16745f;fillColor=#ffffff;strokeWidth=1.5;rounded=1;arcSize=5;verticalAlign=top;align=left;spacingTop=13;spacingLeft=18;fontStyle=1;" vertex="1" parent="1">
           <mxGeometry x="190" y="84" width="825" height="800" as="geometry" />
         </mxCell>
         <mxCell id="capture" value="Capture and review" style="whiteSpace=wrap;html=0;fontFamily=Arial;fontSize=16;fontColor=#142e2a;strokeColor=#16745f;fillColor=#e3f3ee;strokeWidth=1.5;text;align=left;verticalAlign=middle;fontSize=13;strokeColor=none;fillColor=none;" vertex="1" parent="1">

@@ -1,4 +1,4 @@
-# Job Application Tracker
+# AppliedAlready
 
 A local-first Chrome extension for saving job applications.
 
