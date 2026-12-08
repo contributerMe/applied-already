@@ -65,7 +65,7 @@ export function parseBackup(text: string): Backup {
   const parsed: unknown = JSON.parse(text);
   if (!record(parsed) || parsed.version !== 1 || !Array.isArray(parsed.applications) ||
     !parsed.applications.every(application) || !Array.isArray(parsed.events) || !parsed.events.every(event)) {
-    throw new Error('Choose a valid Job Application Tracker JSON backup.');
+    throw new Error('Choose a valid AppliedAlready JSON backup.');
   }
   const ids = new Set(parsed.applications.map(({ id }) => id));
   if (ids.size !== parsed.applications.length ||

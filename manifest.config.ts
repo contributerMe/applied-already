@@ -6,7 +6,7 @@ const extensionKey = process.env.TRACKER_EXTENSION_PUBLIC_KEY;
 
 export default defineManifest({
   manifest_version: 3,
-  name: 'Job Application Tracker',
+  name: 'AppliedAlready',
   version: packageInfo.version,
   description: 'Save and review job applications locally in Chrome.',
   minimum_chrome_version: '116',
@@ -17,7 +17,7 @@ export default defineManifest({
     oauth2: { client_id: gmailClientId, scopes: ['https://www.googleapis.com/auth/gmail.readonly'] },
   } : {}),
   background: { service_worker: 'src/background/index.ts', type: 'module' },
-  action: { default_popup: 'popup.html', default_title: 'Job Application Tracker' },
+  action: { default_popup: 'popup.html', default_title: 'AppliedAlready' },
   side_panel: { default_path: 'sidepanel.html' },
   commands: {
     'track-current-page': {
