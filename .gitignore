@@ -1,0 +1,13 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+
+# Local credentials, signing keys, and exported application data
+.env
+.env.*
+!.env.example
+*.pem
+*.crx
+applications-*.json
+applications-*.csv
